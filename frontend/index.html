@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <meta charset="UTF-8" >
+        <meta name="viewport" content="width-device-width, initial-scale = 1.0">
+        <title>Moodsync - Select user</title>
+        <link rel= "stylesheet" href="index.css">
+    </head>
+    <body>
+           <div class="container">
+        <h1>MoodSync</h1>
+        <p class="mood-question">Who's checking in today?</p>
+        
+        <div class="name-selection" id="nameSelection">
+            <a href="welcome.html?name=reema" class="name-btn">Reema</a>
+            <a href="welcome.html?name=jay" class="name-btn">Jay</a>
+        </div>
+    </div>
+
+          <!-- Load API service FIRST -->
+<script src= "GeneratorAI.js"></script>
+<!-- Then load your main script -->
+<script src="index.js"></script>       
+
+    
+</HTML>
+
+
+<!--
+you can use this for our names selection :  <div class="name-selection" id="nameSelection">
+            <button class="name-btn" onclick="selectName('Reema')">Reema</button>
+            <button class="name-btn" onclick="selectName('Jay')">Jay</button>
+        </div>
+        
+-->

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodSync - Welcome</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1>MoodSync</h1>
+
+        <!-- Mood Screen -->
+        <div class="mood-screen active" id="moodScreen">
+            <div class="welcome-message" id="welcomeMessage">Welcome! 👋</div>
+            <div class="mood-question">How are you feeling today?</div>
+            <div class="mood-options">
+                <button class="mood-btn" onclick="selectMood('happy')">
+                    <span class="emoji">😊</span>
+                    <span class="mood-label">Happy</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('sad')">
+                    <span class="emoji">😢</span>
+                    <span class="mood-label">Sad</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('mad')">
+                    <span class="emoji">😠</span>
+                    <span class="mood-label">Mad</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('stressed')">
+                    <span class="emoji">😰</span>
+                    <span class="mood-label">Stressed</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('cooked')">
+                    <span class="emoji">🍳</span>
+                    <span class="mood-label">Cooked</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('tired')">
+                    <span class="emoji">😫</span>
+                    <span class="mood-label">Tired</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('sleepy')">
+                    <span class="emoji">😴</span>
+                    <span class="mood-label">Sleepy</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('freaky')">
+                    <span class="emoji">👻</span>
+                    <span class="mood-label">Freaky</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('evil')">
+                    <span class="emoji">😈</span>
+                    <span class="mood-label">Evil</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('lovey dovey')">
+                    <span class="emoji">💕</span>
+                    <span class="mood-label">Lovey Dovey</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('meanie')">
+                    <span class="emoji">😤</span>
+                    <span class="mood-label">Meanie</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('hungry')">
+                    <span class="emoji">🍕</span>
+                    <span class="mood-label">Hungry</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('i want to snuggle')">
+                    <span class="emoji">🤗</span>
+                    <span class="mood-label">I Want to Snuggle</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('love me')">
+                    <span class="emoji">🥰</span>
+                    <span class="mood-label">Love Me</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('time to learn arabic')">
+                    <span class="emoji">📚</span>
+                    <span class="mood-label">Time to Learn Arabic</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('i need to lock in')">
+                    <span class="emoji">🔒</span>
+                    <span class="mood-label">I Need to Lock In</span>
+                </button>
+                <button class="mood-btn" onclick="selectMood('sos')">
+                    <span class="emoji">🆘</span>
+                    <span class="mood-label">SOS</span>
+                </button>
+            </div>
+            <button class="back-btn" onclick="goBack()">Back</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
